@@ -2,23 +2,39 @@
 
 **Call to order**
 A meeting was held on Discord on Tuesday January 24th 2023.
+
 Attendees include Lauren Rigante, Despina Koulisakis, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine.
+
 Meeting length: 35 minutes.
+
 
 **Purpose of Meeting**
 Introductory meeting to introduce the team and delegate tasks for sprint 1
 
+
 **Meeting Agenda**
+
 * determine the languages and technologies to be used
+
 * allocate tasks (who will work on front-end or back-end)
+
 * determine when we will have weekly meetings
+
 * delegate tasks for sprint 1
 
+
+
 **Decisions**
+
 Front-End : Lauren Rigante, Despina Koulisakis, Jad Hanna, Ali Noureddine
+
 Back-End : Adel Bouchatta, Danny Mousa, Ali Noureddine
-Technologies : MongoDB, NodeJS, ReactJS,
+
+Technologies : MongoDB, NodeJS, ReactJS.
+
 Meetings : Every Tuesday at 10:15 am on Discord
+
+
 
 Next Meeting : Tuesday January 31st 2023, on discord.
 
