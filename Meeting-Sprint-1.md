@@ -36,6 +36,9 @@ Meetings : Every Tuesday at 10:15 am on Discord
 
 
 
+
+
 Next Meeting : Tuesday January 31st 2023, on discord.
+
 
 Meeting minutes recorded by Lauren Rigante
