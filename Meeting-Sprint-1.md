@@ -1,4 +1,4 @@
-## **### Meeting 1**
+### Meeting 1
 
 **Call to order**
 : A meeting was held on Discord on Tuesday January 24th 2023.
