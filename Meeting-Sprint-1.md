@@ -42,3 +42,44 @@ Next Meeting : Tuesday January 31st 2023, on discord.
 
 
 Meeting minutes recorded by Lauren Rigante
+
+
+
+
+
+# Meeting 2
+
+**Call to order**
+: A meeting was held on Discord on Tuesday January 31st 2023.
+
+Attendees include Lauren Rigante, Despina Koulisakis, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine.
+
+Meeting length: 35 minutes.
+
+
+**Purpose of Meeting**
+ : Review and finalize sprint 1 tasks 
+
+
+**Meeting Agenda**
+
+* review readme
+
+* review user stories
+
+* ensure that everyone has a chance to commit something
+
+
+
+
+**Decisions**
+
+
+
+
+
+
+Next Meeting : Tuesday February 7th 2023, on discord.
+
+
+Meeting minutes recorded by Lauren Rigante
