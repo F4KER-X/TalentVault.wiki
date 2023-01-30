@@ -58,7 +58,7 @@ Meeting length: 35 minutes.
 
 
 **Purpose of Meeting**
- : Review and finalize sprint 1 tasks 
+ : Review and finalize sprint 1 tasks. Delegate tasks for sprint 2
 
 
 **Meeting Agenda**
