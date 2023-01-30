@@ -1,7 +1,7 @@
 ## **Meeting Minutes: Meeting 1**
 
 **Call to order**
-:A meeting was held on Discord on Tuesday January 24th 2023.
+: A meeting was held on Discord on Tuesday January 24th 2023.
 
 Attendees include Lauren Rigante, Despina Koulisakis, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine.
 
@@ -9,7 +9,7 @@ Meeting length: 35 minutes.
 
 
 **Purpose of Meeting**
-Introductory meeting to introduce the team and delegate tasks for sprint 1
+ : Introductory meeting to introduce the team and delegate tasks for sprint 1
 
 
 **Meeting Agenda**
