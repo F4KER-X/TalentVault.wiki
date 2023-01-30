@@ -36,7 +36,7 @@ Meetings : Every Tuesday at 10:15 am on Discord
 
 
 
-
+**Other**
 
 Next Meeting : Tuesday January 31st 2023, on discord.
 
@@ -77,7 +77,7 @@ Meeting length: 35 minutes.
 
 
 
-
+**Other**
 
 Next Meeting : Tuesday February 7th 2023, on discord.
 
