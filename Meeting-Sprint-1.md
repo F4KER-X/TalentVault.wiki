@@ -24,7 +24,7 @@ Meeting length: 35 minutes.
 
 
 
-**Decisions**
+## Decisions
 
 Front-End : Lauren Rigante, Despina Koulisakis, Jad Hanna, Ali Noureddine
 
