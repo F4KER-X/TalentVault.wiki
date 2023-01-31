@@ -76,7 +76,11 @@ Meeting length: 35 minutes.
 
 * Wait for meeting at 10pm to ask TA about commits
 
-* Despina: do the task breakdown in user stories
+* Despina: task breakdown in user stories
+
+* Adel: issues
+
+* Create Cover Report
 
 ### Front-end
 **Beginning Design of Login, Registration, and Home page**
