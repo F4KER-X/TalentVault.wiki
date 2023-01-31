@@ -45,14 +45,14 @@ Meeting minutes recorded by Lauren Rigante
 
 
 
-
-
 # Meeting 2
 
 **Call to order**
 : A meeting was held on Discord on Tuesday January 31st 2023.
 
-Attendees include Lauren Rigante, Despina Koulisakis, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine.
+Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine.
+
+Absences: Despina Koulisakis
 
 Meeting length: 35 minutes.
 
@@ -74,6 +74,25 @@ Meeting length: 35 minutes.
 
 **Decisions**
 
+* Wait for meeting at 10pm to ask TA about commits
+
+* Despina: do the task breakdown in user stories
+
+# Front-end
+**Beginning Design of Login, Registration, and Home page**
+
+* Ali: general design on Figma
+
+* Jad: registration page
+
+* Lauren: login page
+
+* Despina: Home page
+
+
+
+# Back-End
+* continue building API's
 
 
 
