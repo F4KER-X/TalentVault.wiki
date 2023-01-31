@@ -72,13 +72,13 @@ Meeting length: 35 minutes.
 
 
 
-**Decisions**
+## **Decisions**
 
 * Wait for meeting at 10pm to ask TA about commits
 
 * Despina: do the task breakdown in user stories
 
-## Front-end
+### Front-end
 **Beginning Design of Login, Registration, and Home page**
 
 * Ali: general design on Figma
@@ -91,7 +91,7 @@ Meeting length: 35 minutes.
 
 
 
-## Back-End
+### Back-End
 * continue building API's
 
 
