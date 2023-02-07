@@ -8,13 +8,13 @@ Meeting length: 35 minutes.
 
 Purpose of Meeting : General meeting to review sprint 2 tasks 
 
-**** Meeting Agenda
+**Meeting Agenda**
 review guidelines for sprint 2
 Delegate tasks for sprint 2
 Set up next meetings and deadlines
 
 
-Decisions
+## Decisions
 
 You need to:  
 
@@ -42,8 +42,8 @@ DONE
 
 
 
-The following tasks should be completed by the next meeting Tuesday February 14th 2023
-MUST COMPLETE THE NUMBERS : 1,2,6,7
+**The following tasks should be completed by the next meeting Tuesday February 14th 2023**
+EACH OF THE FOLLOWING MUST COMPLETE THE NUMBERS : 1,2,6,7
 1. Browsing for available postings
 Lauren
 
@@ -57,18 +57,18 @@ Adel
 Danny
 
 
-Feature we will be implementing for sprint 2 is creating and managing student profile
+The feature we will be implementing for sprint 2 is creating and managing student profile
 Sign up page - Lauren
 Login page -  Jad
 Profile page - Despina 
 Design of the jobs page - Ali  (no searching before login)
 Home page (Sign up button, login button, info about our company, welcome)- Ali
 
-Deadline for the pages: Weekend of February 17th, 18th, 19th  2023
+**Deadline for the pages:** Weekend of February 17th, 18th, 19th  2023
 
 BACKEND: continue with database and API (Adel, Danny, Ali)
 
-Next meeting we will decide story points (#3) together 
+Next meeting we will decide **story points** (#3) together 
 
 
 Next Meeting : Tuesday February 14th 2023, on discord.
