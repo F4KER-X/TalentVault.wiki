@@ -1,3 +1,5 @@
+# Meeting 1
+
 Call to order : A meeting was held on Discord on Tuesday February 7th 2023.
 
 Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
