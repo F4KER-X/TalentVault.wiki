@@ -1,6 +1,6 @@
 # Meeting 1
 
-Call to order : A meeting was held on Discord on Tuesday February 7th 2023.
+**Call to order :** A meeting was held on Discord on Tuesday February 7th 2023.
 
 Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
 
@@ -8,7 +8,7 @@ Meeting length: 35 minutes.
 
 Purpose of Meeting : General meeting to review sprint 2 tasks 
 
-Meeting Agenda
+**** Meeting Agenda
 review guidelines for sprint 2
 Delegate tasks for sprint 2
 Set up next meetings and deadlines
