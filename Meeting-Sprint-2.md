@@ -71,6 +71,7 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 **Meeting Agenda**
 Review the 4 features along with their task breakdowns, acceptance suites and risks
 Allocate story points to user stories with explanation
+Decide on the 3 additional features to be proposed to the TA
 Review the front end pages (ensure cohesive css design, speak of components)
 Set up next meetings and deadlines
 
@@ -78,6 +79,11 @@ Set up next meetings and deadlines
 ## Decisions
 
 3. Allocate story points to the user stories with explanation.  
+1.	Browsing for available postings  
+2.	Adding and managing postings to the system by the Employers  
+3.	Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview  
+4.	Creating and Managing Student Profile  
+
 
 5. Develop at least one feature and implement it, share, and contribute all to the work (to be tested with TA)  
 
@@ -93,14 +99,11 @@ Set up next meetings and deadlines
 **The following tasks should be completed by the next meeting Tuesday February 21st 2023**
 
 
-**Deadline for the pages:** Weekend of February 17th, 18th, 19th  2023
-
-BACKEND: continue with database and API (Adel, Danny, Ali)
 
 
 
 
-Next Meeting : Tuesday February 21st 2023, on discord.
+Next Meeting : Tuesday February 28th 2023, on discord.
 
 Meeting minutes recorded by Lauren Rigante
 
