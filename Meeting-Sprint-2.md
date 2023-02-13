@@ -79,7 +79,7 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 
 ## Decisions
 
-**Allocate story points to the user stories with explanation.  **
+**Allocate story points to the user stories with explanation.**  
 1. Browsing for available postings  
 2. Adding and managing postings to the system by the Employers  
 3. Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview  
