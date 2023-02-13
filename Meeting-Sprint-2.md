@@ -78,27 +78,25 @@ Set up next meetings and deadlines
 
 ## Decisions
 
-3. Allocate story points to the user stories with explanation.  
-1.	Browsing for available postings  
-2.	Adding and managing postings to the system by the Employers  
-3.	Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview  
-4.	Creating and Managing Student Profile  
+Allocate story points to the user stories with explanation.  
+1. Browsing for available postings  
+2. Adding and managing postings to the system by the Employers  
+3. Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview  
+4. Creating and Managing Student Profile  
 
 
-5. Develop at least one feature and implement it, share, and contribute all to the work (to be tested with TA)  
+3 additional features to propose to TA
+1.
+2.
+3.
 
-6. Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub.  
 
-7. Identify some risks with importance and consequences and 2 possible countermeasure. 
-
-8. Summarize your plan for next sprint (Sprint3 will cover more elaboration on the user stories, the implementation, and the testing…)   
+Summarize your plan for next sprint (Sprint3 will cover more elaboration on the user stories, the implementation, and the testing…)   
 
 
 
 
 **The following tasks should be completed by the next meeting Tuesday February 21st 2023**
-
-
 
 
 
