@@ -9,9 +9,10 @@ Meeting length: 35 minutes.
 Purpose of Meeting : General meeting to review sprint 2 tasks 
 
 **Meeting Agenda**
-review guidelines for sprint 2
-Delegate tasks for sprint 2
-Set up next meetings and deadlines
+
+* review guidelines for sprint 2
+* Delegate tasks for sprint 2
+* Set up next meetings and deadlines
 
 
 ## Decisions
@@ -69,11 +70,11 @@ Meeting length: 35 minutes.
 Purpose of Meeting : General meeting to review progress of sprint 2 tasks and organize tasks for the following week
 
 **Meeting Agenda**
-Review the 4 features along with their task breakdowns, acceptance suites and risks
-Allocate story points to user stories with explanation
-Decide on the 3 additional features to be proposed to the TA
-Review the front end pages (ensure cohesive css design, speak of components)
-Set up next meetings and deadlines
+* Review the 4 features along with their task breakdowns, acceptance suites and risks
+* Allocate story points to user stories with explanation
+* Decide on the 3 additional features to be proposed to the TA
+* Review the front end pages (ensure cohesive css design, speak of components)
+* Set up next meetings and deadlines
 
 
 ## Decisions
