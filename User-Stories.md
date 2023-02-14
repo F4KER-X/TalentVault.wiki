@@ -3,3 +3,4 @@
 - ## [User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)
 - ## [User Story 3: Job Description](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/5)
 - ## [User Story 4: Features](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/6)
+- ## [User Story 5: Creating and managing user profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)
