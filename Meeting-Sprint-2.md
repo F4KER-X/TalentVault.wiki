@@ -24,12 +24,15 @@ Work on the features mentioned below:
 EACH OF THE FOLLOWING MUST COMPLETE THE NUMBERS : 1,2,5,6
 
 1. Browsing for available postings
+
 Lauren
 
 2. Adding and manage postings to the system by the employers
+
 Despina
 
 3. Candidates can apply to employers job postings and get informed by the employer if they are selected
+
 Adel
 
 4. Creating and Managing Student Profile  
