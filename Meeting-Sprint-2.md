@@ -83,29 +83,35 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 ## Decisions
 
 **Allocate story points to the user stories with explanation.**  
-1. Browsing for available postings  
+1. Browsing for available postings 
+5 STORY POINTS: the front-end design of the page will not take long.
+
 2. Adding and managing postings to the system by the Employers  
+3 STORY POINTS: this is just a post request from the form, and it will get added to the data base. To display it we will send a get request. This shouldn't take that long.
+
 3. Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview  
+
+8 STORY POINTS:  applying to the employers job will not take much time, but getting informed by the employer will require more time and manpower as we are not sure how to do this
+
 4. Creating and Managing Student Profile  
+4 STORY POINTS: this wont take much time as it is just forms and database work
 
 
 **3 additional features to propose to TA**
 
-1.
+1. Filter feature to filter job postings
 
-2.
+2. Dashboard -- stats 
 
 3.
 
 
 
-**Summarize your plan for next sprint (Sprint3 will cover more elaboration on the user stories, the implementation, and the testing…)**   
-
-
-
-
 **The following tasks should be completed by the next meeting Tuesday February 21st 2023**
 
+Jad: Finish his page by Friday. look up axios.
+Lauren: look up axios. 
+Despina: look up axios.
 
 
 
