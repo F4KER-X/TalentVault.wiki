@@ -154,10 +154,6 @@ Purpose of Meeting : Meeting to show TA progress work, suggest 3 additional feat
 
 ## Decisions
 
-**Allocate story points to the user stories with explanation.**  
-1. Browsing for available postings 
-
-4. Creating and Managing Student Profile  
 
 
 **3 additional features to propose to TA**
