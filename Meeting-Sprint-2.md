@@ -108,6 +108,8 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 3.
 
 
+**Extended the deadline for the user stories work (task breakdown, test, risk) as it was not completed. **
+
 
 **The following tasks should be completed by the next meeting Friday February 17th 2023**
 
