@@ -84,14 +84,16 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 
 **Allocate story points to the user stories with explanation.**  
 1. Browsing for available postings 
-5 STORY POINTS: the front-end design of the page will not take long.
 
-2. Adding and managing postings to the system by the Employers  
-3 STORY POINTS: this is just a post request from the form, and it will get added to the data base. To display it we will send a get request. This shouldn't take that long.
+5 STORY POINTS: the front-end design of the page will not take long, the implementation of the filter will take longer.
+
+2. Adding and managing postings to the system by the Employers 
+ 
+4 STORY POINTS: this is just post/get requests from the form. We are familiar with this process so it will not take long. 
 
 3. Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview  
 
-8 STORY POINTS:  applying to the employers job will not take much time, but getting informed by the employer will require more time and manpower as we are not sure how to do this
+8 STORY POINTS:  applying to the employers job will not take much time, but getting informed by the employer will require more time and manpower as we are not sure how to do this.
 
 4. Creating and Managing Student Profile  
 4 STORY POINTS: this wont take much time as it is just forms and database work
@@ -107,15 +109,76 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 
 
 
-**The following tasks should be completed by the next meeting Tuesday February 21st 2023**
+**The following tasks should be completed by the next meeting Friday February 17th 2023**
 
-Jad: Finish his page by Friday. look up axios.
+Jad: Finish his page. look up axios.
 Lauren: look up axios. 
 Despina: look up axios.
+Ali: Continue working on authentication
 
 
 
-Next Meeting : Tuesday February 28th 2023, on discord.
+
+Next Meeting : Tuesday February 17th 2023, on Discord.
+
+Meeting minutes recorded by Lauren Rigante
+
+
+
+
+
+
+
+
+
+
+# Meeting 3
+
+
+**Call to order :** A meeting was held in Tutorial on Friday February 17th 2023.
+
+Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
+
+Meeting length: 20 minutes.
+
+Purpose of Meeting : Meeting to show TA progress work, suggest 3 additional features, and  review progress of sprint 2.
+
+**Meeting Agenda**
+* Show TA progress and suggest 3 features
+* Discuss Axios
+* Discuss testing
+* Set up next meetings and deadlines
+
+
+## Decisions
+
+**Allocate story points to the user stories with explanation.**  
+1. Browsing for available postings 
+
+4. Creating and Managing Student Profile  
+
+
+**3 additional features to propose to TA**
+
+1. Filter feature to filter job postings
+
+2. Dashboard -- stats 
+
+3.
+
+
+
+**The following tasks should be completed by the next meeting Tuesday February 21st 2023**
+
+Jad:
+Lauren:
+Despina:
+Ali:
+Danny:
+Adel:
+
+
+Next Meeting : Friday February 24th 2023, in the tutorial.
 
 Meeting minutes recorded by Lauren Rigante
 
