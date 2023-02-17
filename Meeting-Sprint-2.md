@@ -161,7 +161,13 @@ Purpose of Meeting :Finalize sprint 2 tasks. Discuss next steps
 
 
 ### Plan for sprint 3 
+* create dashboard page 
+* Create filter feature 
+* implement the add profile picture feature
 
+* implement adding and managing postings to the system by employer 
+* Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview 
+* Start testing
 
 
 **The following tasks should be completed by the next meeting Tuesday February 21st 2023**
