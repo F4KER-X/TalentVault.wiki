@@ -105,7 +105,7 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 
 2. Dashboard -- stats 
 
-3.
+3. forgot password
 
 
 **Extended the deadline for the user stories work (task breakdown, test, risk) as it was not completed. **
