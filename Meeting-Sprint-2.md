@@ -82,7 +82,7 @@ Purpose of Meeting : General meeting to review progress of sprint 2 tasks and or
 
 ## Decisions
 
-**Allocate story points to the user stories with explanation.**  
+### **Allocate story points to the user stories with explanation.**  
 1. Browsing for available postings 
 
 5 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs  will not take long. What will take long is the implementation of the filter feature. We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
