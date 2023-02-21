@@ -170,6 +170,13 @@ Purpose of Meeting : Review sprint 2 work. Discuss next steps
 
 
 
+**The following tasks should be completed by the next meeting on Tuesday February 28th 2023**
+* Jad and Despina do task breakdown for user story 8
+* Jad and Despina create an acceptance test suite in the creating and managing user profiles story
+* ASK TA how to post the risk (as a doc, on the git, etc)
+
+
+**_TO WORK ON NEXT_**
 
 * HEADER
 * PROFILE PAGE - despina
@@ -177,14 +184,6 @@ Purpose of Meeting : Review sprint 2 work. Discuss next steps
 * FIX LOGIN AND REGISTER BUTTON ON HOMEPAGE -lauren
 * TEST THE PAGE FOR BUGS
 * START WRITING TEST CASES
-
-
-**The following tasks should be completed by the next meeting on Tuesday February 28th 2023**
-* Jad and Despina do task breakdown for user story 8
-* Jad and Despina create an acceptance test suite in the creating and managing user profiles story
-* ASK TA how to post the risk (as a doc, on the git, etc)
-
-
 
 
 Next Meeting : Friday February 24th 2023, in the tutorial.
