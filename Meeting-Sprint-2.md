@@ -178,7 +178,7 @@ Purpose of Meeting : Review sprint 2 work. Discuss next steps
 
 **_TO WORK ON NEXT_**
 
-* HEADER- lauren
+* HEADER- lauren (and whoever else wants to)
 * PROFILE PAGE - despina
 * THE TALENTVAULT LOGO (the logo on all pages should bring you back to home page on click)  - jad
 * FIX LOGIN AND REGISTER BUTTON ON HOMEPAGE (remove post a job btn and split login/register into 2 btns) - jad
