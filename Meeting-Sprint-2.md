@@ -169,15 +169,22 @@ Purpose of Meeting : Review sprint 2 work. Discuss next steps
 * Start testing
 
 
-**The following tasks should be completed by the next meeting on Tuesday February 28th 2023**
-* all tasks should be on the github and linked to the user stories
-* acceptance test suites should be linked to the proper task
-* risks should be comments under the user stories
-* ASK TA if ALL task breakdowns need to be done for all user stories( or just the 2 main ones for sprint 2)
 
-Jad and Despina: acceptance test suite
-Ali:
-Danny:
+
+* HEADER
+* PROFILE PAGE - despina
+* THE TALENTVAULT LOGO (SHOULD BRING YOU BACK TO HOME PAGE) - lauren
+* FIX LOGIN AND REGISTER BUTTON ON HOMEPAGE -lauren
+* TEST THE PAGE FOR BUGS
+* START WRITING TEST CASES
+
+
+**The following tasks should be completed by the next meeting on Tuesday February 28th 2023**
+* Jad and Despina do task breakdown for user story 8
+* Jad and Despina create an acceptance test suite in the creating and managing user profiles story
+* ASK TA how to post the risk (as a doc, on the git, etc)
+
+
 
 
 Next Meeting : Friday February 24th 2023, in the tutorial.
