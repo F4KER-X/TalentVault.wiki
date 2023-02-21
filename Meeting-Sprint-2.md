@@ -148,7 +148,7 @@ Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali No
 
 Meeting length: 40 minutes.
 
-Purpose of Meeting :Finalize sprint 2 tasks. Discuss next steps
+Purpose of Meeting : Review sprint 2 work. Discuss next steps
 
 **Meeting Agenda**
 * Discuss and finalize the task breakdowns, user stories, risks, and test suites for the 2 features. 
