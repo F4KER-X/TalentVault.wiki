@@ -164,24 +164,76 @@ Purpose of Meeting :Finalize sprint 2 tasks. Discuss next steps
 * create dashboard page 
 * Create filter feature 
 * implement the add profile picture feature
-
 * implement adding and managing postings to the system by employer 
 * Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview 
 * Start testing
 
 
-**The following tasks should be completed by the next meeting Tuesday February 21st 2023**
+**The following tasks should be completed by the next meeting on Tuesday February 28th 2023**
+* all tasks should be on the github and linked to the user stories
+* acceptance test suites should be linked to the proper task
+* risks should be comments under the user stories
+* ASK TA if ALL task breakdowns need to be done for all user stories( or just the 2 main ones for sprint 2)
 
-Jad:
-Lauren:
-Despina:
+Jad and Despina: acceptance test suite
 Ali:
 Danny:
-Adel:
 
 
 Next Meeting : Friday February 24th 2023, in the tutorial.
 
 Meeting minutes recorded by Lauren Rigante
 
+
+# Meeting 4
+
+**Call to order :** A meeting was held in tutorial on Friday February 24th 2023.
+
+Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
+
+Meeting length: 40 minutes.
+
+Purpose of Meeting: Show progress of sprint 2 to TA
+
+**Meeting Agenda**
+* Show working website
+* Show format of user story, task breakdowns, acceptance test suites, and risks and countermeasures.
+* Set up next meetings and deadlines
+
+
+## Decisions
+
+
+
+
+Next Meeting :Tuesday February 28th 2023, on discord.
+
+Meeting minutes recorded by Lauren Rigante
+
+
+
+
+# Meeting 5
+
+**Call to order :** A FINAL SPRINT 2 meeting was held on Discord on Tuesday February 28th 2023.
+
+Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
+
+Meeting length: 40 minutes.
+
+Purpose of Meeting: FINALIZE SUBMISSION OF SPRINT 2
+
+**Meeting Agenda**
+* Review sprint 2 working website and github work
+* Set up next meeting
+
+
+## Decisions
+
+
+
+
+Next Meeting :, on discord.
+
+Meeting minutes recorded by Lauren Rigante
 
