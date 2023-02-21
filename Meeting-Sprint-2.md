@@ -183,7 +183,7 @@ Purpose of Meeting : Review sprint 2 work. Discuss next steps
 * THE TALENTVAULT LOGO (SHOULD BRING YOU BACK TO HOME PAGE) - lauren
 * FIX LOGIN AND REGISTER BUTTON ON HOMEPAGE -lauren
 * TEST THE PAGE FOR BUGS
-* START WRITING TEST CASES
+* START WRITING TEST CASES - Adel and lauren
 
 
 Next Meeting : Friday February 24th 2023, in the tutorial.
