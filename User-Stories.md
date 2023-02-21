@@ -5,7 +5,7 @@
 - ## [User Story 4: Features](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/6)
 - ## [User Story 5: Creating and managing user profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)
 
-* ### TASK 1
+
 - ## [User Story 6: Adding and managing postings to the system by the employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)
 
 
