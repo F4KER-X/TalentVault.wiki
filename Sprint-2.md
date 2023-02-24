@@ -18,20 +18,22 @@
 # Risks and countermeasures related to the 2 user stories for sprint 2
 
 ## **User Story #8 Creating and Managing Student Profile**
-Risk and Probability: Due to the lack of experience and time, it will be difficult to ensure that all notifications sent will be secure and free of viruses. For instance, these notifications won't be filtered as spam and the user can potentially be exposed to data theft or other security risks. The probability of this is low but can increase if more users create accounts.
+**Risk and Probability**: Due to the lack of experience and time, it will be difficult to ensure that all notifications sent will be secure and free of viruses. For instance, these notifications won't be filtered as spam and the user can potentially be exposed to data theft or other security risks. The probability of this is low but can increase if more users create accounts.
 
 
-Impact: Users can get their account information stolen if exposed to a harmful notification. This could lead to problems with the law and/or the website being taken down. Thus, the impact is very high.
+**Impact**: Users can get their account information stolen if exposed to a harmful notification. This could lead to problems with the law and/or the website being taken down. Thus, the impact is very high.
 
-Countermeasure: Since there isn't much of a chance for this attack, we can implement a limit of notifications that can be sent at a certain time. This will minimize spam messages being sent.
+**Countermeasure**: Since there isn't much of a chance for this attack, we can implement a limit of notifications that can be sent at a certain time. This will minimize spam messages being sent.
 
-Risk and Probability: The user may miss out on notifications due to technical difficulties. For example, the system can crash and notifications can be delayed. This may make the user miss out on job opportunities. The probability is high because technical issues always happen.
+***
+
+**Risk and Probability**: The user may miss out on notifications due to technical difficulties. For example, the system can crash and notifications can be delayed. This may make the user miss out on job opportunities. The probability is high because technical issues always happen.
 
 
-Impact: If this risk occurs, the user can miss out on job opportunities. The company can also miss out on hiring a good employer. The impact is low because it is not dangerous. If a notification is delayed the employer may get it anyways. Also, if the recruiter gets no response because the notification is never sent, they can always send another one.
+**Impact**: If this risk occurs, the user can miss out on job opportunities. The company can also miss out on hiring a good employer. The impact is low because it is not dangerous. If a notification is delayed the employer may get it anyways. Also, if the recruiter gets no response because the notification is never sent, they can always send another one.
 
 
-Countermeasure: To avoid conflicts between recruiters and employers, if the website is in high capacity the user will be notified that delays might happen. Also, if the employer sends a message and it doesn’t go through within 5 minutes, an error message will be displayed stating that the “message exceeded the minimum sending time”. This will let employers know of the risk and they can decide whether they want to send another one.
+**Countermeasure**: To avoid conflicts between recruiters and employers, if the website is in high capacity the user will be notified that delays might happen. Also, if the employer sends a message and it doesn’t go through within 5 minutes, an error message will be displayed stating that the “message exceeded the minimum sending time”. This will let employers know of the risk and they can decide whether they want to send another one.
 
 
 
