@@ -51,10 +51,12 @@
 
 
 
+***
+
 3 additional features to propose to TA
 
-Filter feature to filter job postings by if they are remote or not and by length of position (full time, part time, contract)
+Filter feature --filter job postings by if they are remote or not and by length of position (full time, part time, contract)
 
-Dashboard -- stats
+Dashboard -- will provide the employer stats about how many people applied to each posting, how many postings they have
 
 forgot password feature
