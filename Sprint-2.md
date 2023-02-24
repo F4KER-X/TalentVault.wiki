@@ -46,7 +46,7 @@
 
 **Countermeasure**: Since there isn't much of a chance for this attack, we can implement a limit of notifications that can be sent at a certain time. This will minimize spam messages being sent.
 
-***
+
 
 **Risk and Probability**: The user may miss out on notifications due to technical difficulties. For example, the system can crash and notifications can be delayed. This may make the user miss out on job opportunities. The probability is high because technical issues always happen.
 
@@ -59,13 +59,17 @@
 
 
 
-Risk and Probability:  Due to the lack of budget and experience of the team, it will be difficult to find a proper robust authentication method. The higher the number of users, the higher the possibility of targeting data theft. 
-Impact: Data breach could be a very big problem for users. They could have their email and password stolen, and it’s associated with their contact information and profile picture. This could lead to possible lawsuits and other project-ending scenarios.  
-Countermeasure: The current countermeasure: As is, the website is too small for this kind of attack. We will be using JWT tokens for now. If the website is to grow another countermeasure will be put in place. A better authentication system such as two-factor authentication will be worked on and more time will be put into investing in a more robust platform.
+**Risk and Probability**:  Due to the lack of budget and experience of the team, it will be difficult to find a proper robust authentication method. The higher the number of users, the higher the possibility of targeting data theft. 
 
-Risk and Probability: The users may input false data. For example, impersonation of other users or adding pdf files or images that could be improper. (For example, someone uploading a book instead of their resume, or inappropriate images). Again, the greater the number of users, and the less the number of admins, the greater the chance.
-Impact: This could ruin the reputation of our website, as well as annoy users into leaving the site, and consider it unprofessional. 
-Countermeasure:  First countermeasure would be having admins monitoring the site. Paid admins looking for trolls to have their account deleted. Eventually, this will reduce the number of people impersonating users or falsifying their data. The second countermeasure possible would be to have an identification system in place. Each user will have to have their data validated by admins to have an official account. And the users who do not have an official account could be “limited-users”.
+**Impact**: Data breach could be a very big problem for users. They could have their email and password stolen, and it’s associated with their contact information and profile picture. This could lead to possible lawsuits and other project-ending scenarios.  
+
+**Countermeasure**: The current countermeasure: As is, the website is too small for this kind of attack. We will be using JWT tokens for now. If the website is to grow another countermeasure will be put in place. A better authentication system such as two-factor authentication will be worked on and more time will be put into investing in a more robust platform.
+
+**Risk and Probability**: The users may input false data. For example, impersonation of other users or adding pdf files or images that could be improper. (For example, someone uploading a book instead of their resume, or inappropriate images). Again, the greater the number of users, and the less the number of admins, the greater the chance.
+
+**Impact**: This could ruin the reputation of our website, as well as annoy users into leaving the site, and consider it unprofessional. 
+
+**Countermeasure**:  First countermeasure would be having admins monitoring the site. Paid admins looking for trolls to have their account deleted. Eventually, this will reduce the number of people impersonating users or falsifying their data. The second countermeasure possible would be to have an identification system in place. Each user will have to have their data validated by admins to have an official account. And the users who do not have an official account could be “limited-users”.
 
 
 
