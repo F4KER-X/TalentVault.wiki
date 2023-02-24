@@ -17,6 +17,27 @@
 
 # Risks and countermeasures related to the 2 user stories for sprint 2
 
+
+
+## **User Story #5 Browsing For Available Job Postings**
+**Risk and Probability**: The user may not find the posting he is looking for. This is highly probable because we do not have filtering. Thus, the higher the number of total postings, the higher the risk.
+
+**Impact**: This may lead to wasted time, and confusion, because the user will have to scroll many pages to find his posting. 
+
+**Countermeasure**: First countermeasure would be to add a system of pages, based on filtering. This can be done in later sprints as the current number of total postings will remain low for now. Thus, the postings the user will be looking for will be loaded first which will greatly decrease his time loss. Second countermeasure possibly is that since the number of postings is currently low, while there is no filtering based on preference, there could be a very simple filtering based on date of creation. The postings created the most recent will be shown and loaded first, because that’s the postings users would have a greater chance of looking for.
+
+**Risk and probability**: Due to the lack of filtering, all postings will be loaded at once. Or, they will have to be all loaded with a certain limit of pages per load. The higher the number of postings, the higher the risk.
+
+**Impact**: There might be memory overuse or a speed problem when loading pages. This is because we do not have filtering, we will have to load all postings until the user finds his desired one. This will also look like a bad system design for the website.
+
+**Countermeasure**: The countermeasure for the memory would be to add a limit of loaded postings per search pages. For example, on browse we will load three pages of 15 postings each. When second page is reached, the three next ones will be loaded. And only the three pages before and after the current page will remain loaded. Another countermeasure is that once reaching a certain point, the previous pages will be unloaded. This will fix the slowness as well as the bad system design because the postings total lengths will be kept at a minimum.
+
+
+***
+
+
+
+
 ## **User Story #8 Creating and Managing Student Profile**
 **Risk and Probability**: Due to the lack of experience and time, it will be difficult to ensure that all notifications sent will be secure and free of viruses. For instance, these notifications won't be filtered as spam and the user can potentially be exposed to data theft or other security risks. The probability of this is low but can increase if more users create accounts.
 
@@ -37,6 +58,14 @@
 
 
 
+
+Risk and Probability:  Due to the lack of budget and experience of the team, it will be difficult to find a proper robust authentication method. The higher the number of users, the higher the possibility of targeting data theft. 
+Impact: Data breach could be a very big problem for users. They could have their email and password stolen, and it’s associated with their contact information and profile picture. This could lead to possible lawsuits and other project-ending scenarios.  
+Countermeasure: The current countermeasure: As is, the website is too small for this kind of attack. We will be using JWT tokens for now. If the website is to grow another countermeasure will be put in place. A better authentication system such as two-factor authentication will be worked on and more time will be put into investing in a more robust platform.
+
+Risk and Probability: The users may input false data. For example, impersonation of other users or adding pdf files or images that could be improper. (For example, someone uploading a book instead of their resume, or inappropriate images). Again, the greater the number of users, and the less the number of admins, the greater the chance.
+Impact: This could ruin the reputation of our website, as well as annoy users into leaving the site, and consider it unprofessional. 
+Countermeasure:  First countermeasure would be having admins monitoring the site. Paid admins looking for trolls to have their account deleted. Eventually, this will reduce the number of people impersonating users or falsifying their data. The second countermeasure possible would be to have an identification system in place. Each user will have to have their data validated by admins to have an official account. And the users who do not have an official account could be “limited-users”.
 
 
 
