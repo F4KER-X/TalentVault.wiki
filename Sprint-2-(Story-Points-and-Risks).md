@@ -1,5 +1,8 @@
 # User Stories and Point Allocation
 
+**[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
+**[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
+
 
 **User Story #5 Browsing for available postings**
 * 5 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs will not take long. What will take long is the implementation of the filter feature (spoken about at the end of this document). We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
