@@ -1,6 +1,8 @@
 # User Stories and Point Allocation
 
 **[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
+
+
 **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
 
 
