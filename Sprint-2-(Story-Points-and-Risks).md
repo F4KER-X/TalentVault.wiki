@@ -1,10 +1,12 @@
 # User Stories and Point Allocation
 
 **[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
+* 2 STORY POINTS: The registration page does not require significant design or user experience considerations, such as complex animations or custom visual elements, which can add complexity and increase the story point value.
+
 
 
 **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
-
+* 2 STORY POINTS: The login page has a well-defined scope and relatively few acceptance criteria. As a result, the team can easily understand what needs to be done and how to test it.
 
 **[User Story #5 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
 * 5 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs will not take long. What will take long is the implementation of the filter feature (spoken about at the end of this document). We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
