@@ -245,6 +245,9 @@ THE NEXT MOST IMPORTANT THING TO WORK ON:
 * pagination
 * more info button brings you to the showing the entire job posting details
 
+
+
+OTHER THINGS
 - about page for the website
 - footer 
 - dashboard with the stats for the recruiter, his job postings, how many people applied to each job. close/reopen jobs.
