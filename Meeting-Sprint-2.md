@@ -225,7 +225,7 @@ Meeting minutes recorded by Lauren Rigante
 
 Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
 
-Meeting length: 20 minutes.
+Meeting length: 35 minutes.
 
 Purpose of Meeting: FINALIZE SUBMISSION OF SPRINT 2
 
@@ -233,23 +233,23 @@ Purpose of Meeting: FINALIZE SUBMISSION OF SPRINT 2
 * Review sprint 2 working website and github work
 * Set up next meeting
 
-
 ## Decisions
 
 * do a bug bash
+* PULL REQUEST AND REVIEWERS (if there are errors, leave detailed comments), then we will merge to main
 * do demo video
 
 THE NEXT MOST IMPORTANT THING TO WORK ON:
-**- Browsing job posting pages**
-* search feature/ filter feature
-* pagination
-* more info button brings you to the showing the entire job posting details
+**- -----Browsing job posting pages-------**
+* search feature/ filter feature -- waiting on approval from TA
+* pagination --Lauren
+* more info button on the job brings you to a page showing the entire job posting details in depth -- Ali
 
 
 
 OTHER THINGS
-- about page for the website
-- footer 
+- about page for the website ---Despina
+- footer ---- jad
 - dashboard with the stats for the recruiter, his job postings, how many people applied to each job. close/reopen jobs.
 
 
