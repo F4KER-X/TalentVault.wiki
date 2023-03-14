@@ -59,7 +59,13 @@ Purpose of Meeting : Update team on tasks
 * talk about testing using traviscl
 
 ## Decisions
+if someone applies, how will a recruiter be able to see the application. --> applying functionality
 
+
+updating application status -- pending, accepted, rejected.
+
+
+if accepted, this is where the notification comes in, applicant but be notified that theyve been accepted
 
 ### Things to keep track of
 * Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview 
