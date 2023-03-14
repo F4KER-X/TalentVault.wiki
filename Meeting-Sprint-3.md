@@ -37,3 +37,44 @@ CHECK THE EXCEL SHEET SENT IN THE DISCORD
 Next Meeting : Friday March 10th 2023, in the tutorial.
 
 Meeting minutes recorded by Lauren Rigante
+
+
+
+
+
+# Meeting 2
+
+
+**Call to order :** A meeting was held on Discord on Tuesday March 14th 2023.
+
+Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
+
+Meeting length: 40 minutes.
+
+Purpose of Meeting : Update team on tasks
+
+**Meeting Agenda**
+* check excel sheet tasks and review which tasks were successfully completed and which werent.
+* Assign remaining tasks on excel sheet and assign deadlines for them
+* talk about testing using traviscl
+
+## Decisions
+
+
+### Things to keep track of
+* Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview 
+* Implement filter and search feature
+* implement dashboard with stats
+* implement FAQ/contact us section
+* Start testing
+
+
+
+**_TO WORK ON NEXT_**
+
+CHECK THE EXCEL SHEET SENT IN THE DISCORD
+
+
+Next Meeting : Friday March 17th 2023, in the tutorial.
+
+Meeting minutes recorded by Lauren Rigante
