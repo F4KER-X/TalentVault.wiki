@@ -15,3 +15,4 @@ A dashboard page that will show statistics for applicants such as
 
 ## Feature 3
 A report bug / contact us feature
+* containing a text box where users can report issues or ask questions
