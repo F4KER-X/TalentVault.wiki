@@ -145,7 +145,7 @@ countermeasure:
 
 **Risk**: If a person is applying to many jobs, their view application page will be cluttered with job posts. This will make it difficult to see which jobs are currently relevant to them, and which are older jobs.
 
-**Probability:** High
+**Probability:** High, usually when people are searching for jobs they apply to a high number.
 
 **impact:** It is not a problem with functionality, but more a nuisance. It is not user friendly.
 
@@ -174,7 +174,6 @@ countermeasure:
 
 
 ## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
-
 
 Risk:
 
