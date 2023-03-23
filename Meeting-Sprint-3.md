@@ -31,7 +31,7 @@ Purpose of Meeting : General Sprint 3 introduction meeting
 
 **_TO WORK ON NEXT_**
 
-DEADLINE TO COMPLETE YOUR TASKS IS MONDAY MARCH 13TH 2023
+### NEW TASKS ASSIGNED -DEADLINE MONDAY MARCH 13TH 2023
 
 * Adel: Finish task S( application component)
 * Lauren: Finish Task H (implement the create-job form for recruiters) and E (implement pagination for the display of jobs)
@@ -78,7 +78,7 @@ checking which tasks were completed for their deadline and which werent
 * Despina: Finish task P (apply button functionality) **INCOMPLETE**
 
 
-### NEW TASKS ASSIGNED TO BE COMPLETED FOR TUESDAY MARCH 21ST 
+### NEW TASKS ASSIGNED DEADLINE- TUESDAY MARCH 21ST 
 * Adel: complete task Q (view my application page) and R (manage applications)
 * Lauren: begin work on task T (CSS andfrontend of the filter and search bar) and U (javascript implementation)
 * Danny: Complete task K and N
@@ -135,7 +135,7 @@ checking which tasks were completed for their deadline and which werent
 * Despina: Complete Task P  (apply button functionality) **INCOMPLETE**
 
 
-### NEW TASKS ASSIGNED  TO BE COMPLETED FOR MARCH 25th
+### NEW TASKS ASSIGNED- DEADLINE SATURDAY MARCH 25th
 Adel: Documentation, all user stories, story points, risk management, UAT , review PRs
 Lauren: Documentation, all user stories, story points, risk management, UAT , review PRs
 Danny: Debug system, Review PRs
