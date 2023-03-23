@@ -78,7 +78,7 @@ checking which tasks were completed for their deadline and which werent
 * Despina: Finish task P (apply button functionality) **INCOMPLETE**
 
 
-NEW TASKS TO BE COMPLETED FOR TUESDAY MARCH 21ST 
+### NEW TASKS ASSIGNED TO BE COMPLETED FOR TUESDAY MARCH 21ST 
 * Adel: complete task Q (view my application page) and R (manage applications)
 * Lauren: begin work on task T (CSS andfrontend of the filter and search bar) and U (javascript implementation)
 * Danny: Complete task K and N
@@ -88,7 +88,7 @@ NEW TASKS TO BE COMPLETED FOR TUESDAY MARCH 21ST
 
 
 
-### Things to keep track of
+Things to keep track of
 * Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview 
 * Implement filter and search feature
 * implement dashboard with stats
@@ -135,7 +135,7 @@ checking which tasks were completed for their deadline and which werent
 * Despina: Complete Task P  (apply button functionality) **INCOMPLETE**
 
 
-NEW TASKS TO BE COMPLETED FOR MARCH 25th
+### NEW TASKS ASSIGNED  TO BE COMPLETED FOR MARCH 25th
 Adel: Documentation, all user stories, story points, risk management, UAT , review PRs
 Lauren: Documentation, all user stories, story points, risk management, UAT , review PRs
 Danny: Debug system, Review PRs
