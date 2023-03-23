@@ -16,11 +16,12 @@
 **[User Story #7 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 * 8 STORY POINTS: applying to the employers job will not take much time, but getting informed by the employer will require more time and manpower as we are not sure how to do this.
 
-**[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
-* 3 STORY POINTS: Implementing the apply functionality may take some time, but viewing the applications will be a quick process as it is simple to the view jobs functionality that we have already implemented
 
 **[User Story #8 Creating and Managing Student Profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
 * 4 STORY POINTS: This wont take much time as it is just forms and database work. We are familiar with this process thanks to experience in other projects.
+
+**[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
+* 3 STORY POINTS: Implementing the apply functionality may take some time, but viewing the applications will be a quick process as it is simple to the view jobs functionality that we have already implemented
 
 **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 * 6 STORY POINTS: This will take a while because we are unsure of how to implement this and none of us have previous experience doing something similar
@@ -37,9 +38,13 @@
 
 # Risks and countermeasures related to the 2 user stories for sprint 2
 
+## **[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
+
+## **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
 
 
-## **User Story #5 Browsing For Available Job Postings**
+
+## **[User Story #5 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
 **Risk and Probability**: The user may not find the posting he is looking for. This is highly probable because we do not have filtering. Thus, the higher the number of total postings, the higher the risk.
 
 **Impact**: This may lead to wasted time, and confusion, because the user will have to scroll many pages to find his posting. 
@@ -54,6 +59,13 @@
 
 
 ***
+
+
+## **[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
+
+## **[User Story #7 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
+
+
 
 
 
@@ -92,13 +104,17 @@
 **Countermeasure**:  First countermeasure would be having admins monitoring the site. Paid admins looking for trolls to have their account deleted. Eventually, this will reduce the number of people impersonating users or falsifying their data. The second countermeasure possible would be to have an identification system in place. Each user will have to have their data validated by admins to have an official account. And the users who do not have an official account could be “limited-users”.
 
 
+***
 
 
+## **[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
+
+## **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
+
+## **[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
 
 
-
-
-
+## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
 
 
 
