@@ -79,12 +79,12 @@ checking which tasks were completed for their deadline and which werent
 
 
 NEW TASKS TO BE COMPLETED FOR TUESDAY MARCH 21ST 
-Adel: complete task Q (view my application page) and R (manage applications)
-Lauren: begin work on task T (CSS andfrontend of the filter and search bar) and U (javascript implementation)
-Danny: Complete task K and N
-Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
-Jad: Complete task L (allow recruiter to view who applied)
-Despina: Complete Task P  (apply button functionality)
+* Adel: complete task Q (view my application page) and R (manage applications)
+* Lauren: begin work on task T (CSS andfrontend of the filter and search bar) and U (javascript implementation)
+* Danny: Complete task K and N
+* Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
+* Jad: Complete task L (allow recruiter to view who applied)
+* Despina: Complete Task P  (apply button functionality)
 
 
 
@@ -127,12 +127,12 @@ Purpose of Meeting : Update team on tasks, finalize tasks
 checking which tasks were completed for their deadline and which werent
 
 
-Adel: complete task Q (view my application page) and R (manage applications) **COMPLETED**
-Lauren: complete work on task T (CSS andfrontend of the filter and search bar) **COMPLETED** and begin U (javascript implementation) **PROGRESS**
-Danny: Complete task K and N **COMPLETED**
-Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest) **PROGRESS**
-Jad: Complete task L (allow recruiter who view who applied), and footer **INCOMPLETE**
-Despina: Complete Task P  (apply button functionality) **INCOMPLETE**
+* Adel: complete task Q (view my application page) and R (manage applications) **COMPLETED**
+* Lauren: complete work on task T (CSS andfrontend of the filter and search bar) **COMPLETED** and begin U (javascript implementation) **PROGRESS**
+* Danny: Complete task K and N **COMPLETED**
+* Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest) **PROGRESS**
+* Jad: Complete task L (allow recruiter who view who applied), and footer **INCOMPLETE**
+* Despina: Complete Task P  (apply button functionality) **INCOMPLETE**
 
 
 NEW TASKS TO BE COMPLETED FOR MARCH 25th
