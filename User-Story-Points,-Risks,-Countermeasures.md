@@ -53,9 +53,13 @@
 
 ## **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
 
-Risk and probability
-impact
-countermeasure
+**Risk:** The user forgets their password and is unable to login.
+
+**Probability:** High, users forget their passwords often.
+
+**impact:** It will be extremely frustrating for users if they are unable to log in, especially if they have received an email saying they have been selected for a job and they can no longer access this job because they dont have their password.
+
+**countermeasure:** Perhaps provide a forgot password feature that can help users recover their accounts by resetting their passwords.
 
 
 
