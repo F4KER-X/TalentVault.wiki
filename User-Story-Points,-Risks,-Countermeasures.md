@@ -79,10 +79,13 @@ countermeasure
 
 ## **[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
 
-Risk 
-Probability
-impact
-countermeasure
+**Risk:** An employer can delete a job without deleting the applications associated with it. All of the candidates who applied to this job who have not been rejected or accepted will be confused as their application status will be marked pending indefinitely.
+
+**Probability**: High. Its possible a company cancels a job as it doesnt need it anymore, or that a recruiter finds their perfect candidate. Instead of marking the job closed, they can delete it.
+
+**impact: ** Applicants will be frustrated as they will believe their jobs are pending when in reality they've been closed by the recruiters. 
+
+**countermeasure: ** Make sure that when a job is deleted, the applications are deleted as well so the applicant doesnt think that their application is pending indefinitely.
 
 
 
