@@ -136,9 +136,13 @@ countermeasure
 
 ## **[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
 
-Risk and probability
-impact
-countermeasure
+**Risk**: If a person is applying to many jobs, their view application page will be cluttered with job posts. This will make it difficult to see which jobs are currently relevant to them, and which are older jobs.
+
+**Probability:** High
+
+**impact:** It is not a problem with functionality, but more a nuisance. It is not user friendly.
+
+**countermeasure**: We should implement a function that removes the jobs from the view application page once the job is closed, or a functionality that allows users to delete an application (not the actual application, but the view of it in their page) when theyve been rejected. That way they are not being displayed old closed jobs or jobs theyve been rejected from.
 
 ## **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 
