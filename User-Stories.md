@@ -14,3 +14,5 @@
 - ## [User Story 8: Candidates can get informed by the system if selected for an interview by Employer](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)
 - ## [User Story 9: Applicants are able to apply for a job and view their own applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)
 
+
+- ## [User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)
