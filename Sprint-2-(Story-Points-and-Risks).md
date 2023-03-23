@@ -41,8 +41,11 @@
 ## **[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
 
 Risk: Someone could register for an account with an email thats already in the system
-Probability: Low, as we assume people will be registering with their own emails and will know if they have an account with us or not. This will only happen if a person forgets they have an account with us, a person makes a typo in an email address that happens to be another users email address, or a person is deliberately trying to use another persons email address to register. 
+
+Probability: Low, as we assume people will be registering with their own emails and will know if they have an account with us or not. This will only happen if a person forgets they have an account with us, a person makes a typo in an email address that happens to be another users email address, or a person is deliberately trying to use another persons email address to register.
+ 
 Impact:  This has a great impact as it will cause inconsistencies when the users try to apply to jobs. We wont know which user is actually applying (ex: one is a software engineer, the other is an accountant, what if the accountants cv is sent to a software job).
+
 Countermeasure: Implement a security functionality that checks the database to see if the email has already been registered. If the email is registered, throw an error to the user to let them know.
 
 ***
