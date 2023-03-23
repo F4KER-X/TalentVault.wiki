@@ -36,7 +36,7 @@
  
 
 
-# Risks and countermeasures related to the 2 user stories for sprint 2
+# Risks and countermeasures for user stories
 
 ## **[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
 
