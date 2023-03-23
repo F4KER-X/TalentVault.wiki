@@ -145,8 +145,8 @@ Despina: Complete Task P  (apply button functionality) **COMPLETED** , and task 
 
 Things to keep track of
 * Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview **COMPLETED**
-* Implement filter and search feature**PROGRESS**
-* implement dashboard with stats**PROGRESS**
+* Implement filter and search feature **PROGRESS**
+* implement dashboard with stats **PROGRESS**
 * implement FAQ/contact us section **PROGRESS**
 * Start testing **PROGRESS**
 * Documentation for sprint 3 ***PROGRESS**
