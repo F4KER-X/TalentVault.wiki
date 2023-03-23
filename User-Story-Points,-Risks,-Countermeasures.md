@@ -44,7 +44,7 @@
 
 **Probability:** Low, as we assume people will be registering with their own emails and will know if they have an account with us or not. This will only happen if a person forgets they have an account with us, a person makes a typo in an email address that happens to be another users email address, or a person is deliberately trying to use another persons email address to register.
  
-**Impact: ** This has a great impact as it will cause inconsistencies when the users try to apply to jobs. We wont know which user is actually applying (ex: one is a software engineer, the other is an accountant, what if the accountants cv is sent to a software job).
+**Impact:** This has a great impact as it will cause inconsistencies when the users try to apply to jobs. We wont know which user is actually applying (ex: one is a software engineer, the other is an accountant, what if the accountants cv is sent to a software job).
 
 **Countermeasure:** Implement a security functionality that checks the database to see if the email has already been registered. If the email is registered, throw an error to the user to let them know.
 
@@ -83,17 +83,20 @@ countermeasure
 
 **Probability**: High. Its possible a company cancels a job as it doesnt need it anymore, or that a recruiter finds their perfect candidate. Instead of marking the job closed, they can delete it.
 
-**impact: ** Applicants will be frustrated as they will believe their jobs are pending when in reality they've been closed by the recruiters. 
+**impact:** Applicants will be frustrated as they will believe their jobs are pending when in reality they've been closed by the recruiters. 
 
-**countermeasure: ** Make sure that when a job is deleted, the applications are deleted as well so the applicant doesnt think that their application is pending indefinitely.
+**countermeasure:** Make sure that when a job is deleted, the applications are deleted as well so the applicant doesnt think that their application is pending indefinitely.
 
 
 
 ## **[User Story #7 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 
 Risk:
+
 probability:
+
 impact:
+
 countermeasure:
 
 
@@ -170,8 +173,11 @@ countermeasure:
 
 
 Risk:
+
 Probability:
+
 impact:
+
 countermeasure:
 ***
 
