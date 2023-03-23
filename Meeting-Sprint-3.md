@@ -78,7 +78,7 @@ checking which tasks were completed for their deadline and which werent
 * Despina: Finish task P (apply button functionality) **INCOMPLETE**
 
 
-### NEW TASKS ASSIGNED DEADLINE- TUESDAY MARCH 21ST 
+### NEW TASKS ASSIGNED- DEADLINE TUESDAY MARCH 21ST 
 * Adel: complete task Q (view my application page) and R (manage applications)
 * Lauren: begin work on task T (CSS andfrontend of the filter and search bar) and U (javascript implementation)
 * Danny: Complete task K and N
