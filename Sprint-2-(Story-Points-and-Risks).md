@@ -48,7 +48,7 @@
 
 **Countermeasure:** Implement a security functionality that checks the database to see if the email has already been registered. If the email is registered, throw an error to the user to let them know.
 
-***
+
 
 
 ## **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
@@ -57,7 +57,7 @@ Risk and probability
 impact
 countermeasure
 
-***
+
 
 
 ## **[User Story #5 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
@@ -74,7 +74,7 @@ countermeasure
 **Countermeasure**: The countermeasure for the memory would be to add a limit of loaded postings per search pages. For example, on browse we will load three pages of 15 postings each. When second page is reached, the three next ones will be loaded. And only the three pages before and after the current page will remain loaded. Another countermeasure is that once reaching a certain point, the previous pages will be unloaded. This will fix the slowness as well as the bad system design because the postings total lengths will be kept at a minimum.
 
 
-***
+
 
 
 ## **[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
@@ -84,7 +84,7 @@ Probability
 impact
 countermeasure
 
-***
+
 
 ## **[User Story #7 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 
@@ -95,7 +95,7 @@ countermeasure
 
 
 
-***
+
 
 
 
@@ -133,29 +133,25 @@ countermeasure
 **Countermeasure**:  First countermeasure would be having admins monitoring the site. Paid admins looking for trolls to have their account deleted. Eventually, this will reduce the number of people impersonating users or falsifying their data. The second countermeasure possible would be to have an identification system in place. Each user will have to have their data validated by admins to have an official account. And the users who do not have an official account could be “limited-users”.
 
 
-***
-
 
 ## **[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
 
 Risk and probability
 impact
 countermeasure
-***
 
 ## **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 
 Risk and probability
 impact
 countermeasure
-***
 
 ## **[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
 
 Risk and probability
 impact
 countermeasure
-***
+
 
 ## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
 
