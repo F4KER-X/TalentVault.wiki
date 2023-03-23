@@ -31,14 +31,14 @@ Purpose of Meeting : General Sprint 3 introduction meeting
 
 **_TO WORK ON NEXT_**
 
-DEADLINE MONDAY MARCH 13TH 2023
+DEADLINE TO COMPLETE YOUR TASKS IS MONDAY MARCH 13TH 2023
 
-Adel: Finish task S and R
-Lauren: Finish Task H (implement the create-job form for recruiters) and E (implement pagination for the display of jobs)
-Danny: Finish Task O (application model and routes), and J (edit functionality for job posts)
-Ali: Finish Task A (job main page) and B(job component).
-Jad: Finish task G(view my jobs page) 
-Despina: Finish task P (apply button functionality)
+* Adel: Finish task S( application component)
+* Lauren: Finish Task H (implement the create-job form for recruiters) and E (implement pagination for the display of jobs)
+* Danny: Finish Task O (application model and routes), and J (edit functionality for job posts)
+* Ali: Finish Task A (job main page) and B(job component).
+* Jad: Finish task G(view my jobs page) , and footer
+* Despina: Finish task P (apply button functionality)
 
 
 
@@ -67,13 +67,26 @@ Purpose of Meeting : Update team on tasks
 * talk about testing using traviscl
 
 ## Decisions
-if someone applies, how will a recruiter be able to see the application. --> applying functionality
+checking which tasks were completed for their deadline and which werent
 
 
-updating application status -- pending, accepted, rejected.
+* Adel: Finish task S( application component) **COMPLETED**
+* Lauren: Finish Task H (implement the create-job form for recruiters) and E (implement pagination for the display of jobs) **COMPLETED**
+* Danny: Finish Task O (application model and routes), and J (edit functionality for job posts)**COMPLETED**
+* Ali: Finish Task A (job main page) and B(job component).**COMPLETED**
+* Jad: Finish task G(view my jobs page) **COMPLETED** footer **INCOMPLETE**
+* Despina: Finish task P (apply button functionality) **INCOMPLETE**
 
 
-if accepted, this is where the notification comes in, applicant but be notified that theyve been accepted
+NEW TASKS TO BE COMPLETED FOR TUESDAY MARCH 21ST 
+Adel: complete task Q (view my application page) and R (manage applications)
+Lauren: begin work on task T (CSS andfrontend of the filter and search bar) and U (javascript implementation)
+Danny: Complete task K and N
+Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
+Jad: Complete task L (allow recruiter to view who applied)
+Despina: Complete Task P  (apply button functionality)
+
+
 
 ### Things to keep track of
 * Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview 
@@ -84,11 +97,64 @@ if accepted, this is where the notification comes in, applicant but be notified 
 
 
 
-**_TO WORK ON NEXT_**
+CHECK THE EXCEL SHEET SENT IN THE DISCORD
+
+
+Next Meeting : Tuesday March 21st 2023, in the tutorial.
+
+Meeting minutes recorded by Lauren Rigante
+
+
+
+# Meeting 3
+
+
+
+**Call to order :** A meeting was held on Discord on Tuesday March 21st 2023.
+
+Attendees include Lauren Rigante, Adel Bouchatta, Jad Hanna, Danny Mousa, Ali Noureddine, Despina Koulisakis
+
+Meeting length: 40 minutes.
+
+Purpose of Meeting : Update team on tasks, finalize tasks
+
+**Meeting Agenda**
+* check excel sheet tasks and review which tasks were successfully completed and which werent.
+* Assign remaining tasks on excel sheet and assign deadlines for them
+
+
+## Decisions
+checking which tasks were completed for their deadline and which werent
+
+
+Adel: complete task Q (view my application page) and R (manage applications) **COMPLETED**
+Lauren: complete work on task T (CSS andfrontend of the filter and search bar) **COMPLETED** and begin U (javascript implementation) **PROGRESS**
+Danny: Complete task K and N **COMPLETED**
+Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest) **PROGRESS**
+Jad: Complete task L (allow recruiter who view who applied), and footer **INCOMPLETE**
+Despina: Complete Task P  (apply button functionality) **INCOMPLETE**
+
+
+NEW TASKS TO BE COMPLETED FOR MARCH 25th
+Adel: Documentation, all user stories, story points, risk management, UAT , review PRs
+Lauren: Documentation, all user stories, story points, risk management, UAT , review PRs
+Danny: Debug system, Review PRs
+Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
+Jad: Complete task L (allow recruiter to view who applied), and footer
+Despina: Complete Task P  (apply button functionality) **COMPLETED** , and task V (report bug feature css)
+
+### Things to keep track of
+* Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview **COMPLETED**
+* Implement filter and search feature**PROGRESS**
+* implement dashboard with stats**PROGRESS**
+* implement FAQ/contact us section **PROGRESS**
+* Start testing **PROGRESS**
+* Documentation for sprint 3 ***PROGRESS**
 
 CHECK THE EXCEL SHEET SENT IN THE DISCORD
 
 
-Next Meeting : Friday March 17th 2023, in the tutorial.
+Next Meeting : Friday March 24th 2023, in the tutorial.
 
 Meeting minutes recorded by Lauren Rigante
+
