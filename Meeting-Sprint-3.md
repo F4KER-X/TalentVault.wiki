@@ -31,7 +31,15 @@ Purpose of Meeting : General Sprint 3 introduction meeting
 
 **_TO WORK ON NEXT_**
 
-CHECK THE EXCEL SHEET SENT IN THE DISCORD
+DEADLINE MONDAY MARCH 13TH 2023
+
+Adel: Finish task S and R
+Lauren: Finish Task H (implement the create-job form for recruiters) and E (implement pagination for the display of jobs)
+Danny: Finish Task O (application model and routes), and J (edit functionality for job posts)
+Ali: Finish Task A (job main page) and B(job component).
+Jad: Finish task G(view my jobs page) 
+Despina: Finish task P (apply button functionality)
+
 
 
 Next Meeting : Friday March 10th 2023, in the tutorial.
