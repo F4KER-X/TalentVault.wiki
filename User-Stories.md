@@ -17,4 +17,4 @@
 
 - ## [User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)
 
-- ## [User Story 11: Applicants can view statistics about their applications] (https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)
+- ## [User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)
