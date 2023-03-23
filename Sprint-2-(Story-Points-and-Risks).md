@@ -99,7 +99,7 @@ countermeasure
 
 
 
-## **User Story #8 Creating and Managing Student Profile**
+## **[User Story #8 Creating and Managing Student Profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
 **Risk and Probability**: Due to the lack of experience and time, it will be difficult to ensure that all notifications sent will be secure and free of viruses. For instance, these notifications won't be filtered as spam and the user can potentially be exposed to data theft or other security risks. The probability of this is low but can increase if more users create accounts.
 
 
