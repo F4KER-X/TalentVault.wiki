@@ -164,23 +164,23 @@
 
 ## **[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
 
-Risk:
+**Risk:** Applicants may be shown inaccurate statistics and/or might misinterpret the statistics they view. 
 
-Probability:
+**Probability:** High. Biases behind statistics as well as lack of knowledge can easily alter the applicant’s perception of their statistical results.
 
-impact:
+**impact:** This can lead to misunderstandings if the applicants are given inaccurate statistics. Also, misuse of statistics might lead applicants to make wrong decisions about their careers, which gives rise to issues between the applicants and us.
 
-countermeasure:
+**countermeasure:** Ensure that applicants understand the statistics given to them by providing a detailed explanation of their results as well as the means of calculating these results.
 
 
 ## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
 
-Risk:
+**Risk:** Users may submit inaccurate bug reports. This refers to reports that are incomplete and provide the developers with minimal understanding of the bug.
 
-Probability:
+**Probability:** High. The general public doesn’t properly understand how to describe a bug, which will lead to an inaccurate report.
 
-impact:
+**impact:** Inaccurate bug reports will result in lots of work from the website developers since they will need to spend time understanding what and where the bug is and how to fix it. This creates lots of frustration and wasted time spent.
 
-countermeasure:
+**countermeasure:** To minimize this risk, the report bug form should be very detailed to ensure that the user lists where and when exactly the bug was found. In addition, the form should be blocked from being sent to the developers if the user left a section blank (ensuring that the report is as detailed as possible)
 ***
 
