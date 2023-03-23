@@ -95,13 +95,13 @@
 
 ## **[User Story #7 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 
-Risk:
+**Risk**: A user may accidentally apply twice to the same posting.
 
-probability:
+**probability:** The probability is high. If the user is applying to jobs and is not keeping track of which job they are applying to , they may accidentally apply to the same job twice since this job was appealing to them the first time around. They may also be confused and think that their first application never actually went through, and will be inclined to send multiple applications.
 
-impact:
+**impact:** Applicants will be frustrated with our system and may want to stop using it as they believe none of their applications are going through.
 
-countermeasure:
+**countermeasure:** Ensure that once a candidate applies to a job and the application goes through, that apply button is blocked so they cannot apply a second time. Perhaps we can implement a button change where once the user applies, the blue "Apply" button becomes a green "applied" button that cannot be clicked.
 
 
 
