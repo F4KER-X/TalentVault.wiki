@@ -40,11 +40,17 @@
 
 ## **[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
 
+Risk and probability
+impact
+countermeasure
 ***
 
 
 ## **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
 
+Risk and probability
+impact
+countermeasure
 
 ***
 
@@ -68,11 +74,17 @@
 
 ## **[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
 
+Risk and probability
+impact
+countermeasure
 
 ***
 
 ## **[User Story #7 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 
+Risk and probability
+impact
+countermeasure
 
 
 
@@ -119,20 +131,30 @@
 
 ## **[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
 
+Risk and probability
+impact
+countermeasure
 ***
 
 ## **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 
+Risk and probability
+impact
+countermeasure
 ***
 
 ## **[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
 
-
+Risk and probability
+impact
+countermeasure
 ***
 
 ## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
 
 
-
+Risk and probability
+impact
+countermeasure
 ***
 
