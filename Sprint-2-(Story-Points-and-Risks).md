@@ -4,7 +4,6 @@
 * 2 STORY POINTS: The registration page does not require significant design or user experience considerations, such as complex animations or custom visual elements, which can add complexity and increase the story point value.
 
 
-
 **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
 * 2 STORY POINTS: The login page has a well-defined scope and relatively few acceptance criteria. As a result, the team can easily understand what needs to be done and how to test it.
 
@@ -19,6 +18,15 @@
 
 **[User Story #8 Creating and Managing Student Profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
 * 4 STORY POINTS: This wont take much time as it is just forms and database work. We are familiar with this process thanks to experience in other projects.
+
+User Story 9: Search and Filter Additional Feature
+* 6 STORY POINTS: This will take a while because we are unsure of how to implement this and none of us have previous experience doing something similar
+
+User Story 10: Application Statistics Page Additional Feature
+* 4 STORY POINTS: This will Not take that long as we are familiar enough with JS  and database work to implement functions that calculate the statistics we are looking for (how many jobs applied to total, how many accepted, how many rejected)
+
+User Story 11: Report Bug Additional Feature
+* 2 STORY POINTS : The CSS/HTML for this page will be simple, and we are familiar with how to implement the functionality thanks to previous projects
 
 
 
