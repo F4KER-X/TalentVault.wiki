@@ -143,7 +143,7 @@ Ali: Begin task X (the statistics dashboard additional feature), and begin testi
 Jad: Complete task L (allow recruiter to view who applied), and footer
 Despina: Complete Task P  (apply button functionality) **COMPLETED** , and task V (report bug feature css)
 
-### Things to keep track of
+Things to keep track of
 * Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview **COMPLETED**
 * Implement filter and search feature**PROGRESS**
 * implement dashboard with stats**PROGRESS**
