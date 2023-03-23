@@ -146,15 +146,24 @@ countermeasure
 
 ## **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 
-Risk and probability
-impact
-countermeasure
+**Risk: ** The user adds so many filters that no jobs exist with the matching filters.
+
+**Probability: **High, people are picky with jobs are and likely to filter for their dream job. Its possible this job doesnt exist
+
+**impact:** This is a low impact risk, as this is a common occurrence on many websites with filters.
+
+**countermeasure:** Have a message that displays when there is no matching results, and prompt users to remove some of the filters
+
 
 ## **[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
 
-Risk and probability
-impact
-countermeasure
+Risk:
+
+Probability:
+
+impact:
+
+countermeasure:
 
 
 ## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
