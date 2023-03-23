@@ -158,3 +158,13 @@ Next Meeting : Friday March 24th 2023, in the tutorial.
 
 Meeting minutes recorded by Lauren Rigante
 
+
+
+***
+
+
+**excel sheet**
+
+
+
+https://docs.google.com/spreadsheets/d/1gqbgqD_GT6fHeY52uWDoWc_0fdAwy-GWsx2Rwr6tkBY/edit#gid=1264950247
