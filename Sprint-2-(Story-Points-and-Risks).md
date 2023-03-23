@@ -88,13 +88,10 @@ countermeasure
 
 ## **[User Story #7 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 
-Risk 
-probability
-impact
-countermeasure
-
-
-
+Risk:
+probability:
+impact:
+countermeasure:
 
 
 
@@ -142,13 +139,13 @@ countermeasure
 
 **impact:** It is not a problem with functionality, but more a nuisance. It is not user friendly.
 
-**countermeasure**: We should implement a function that removes the jobs from the view application page once the job is closed, or a functionality that allows users to delete an application (not the actual application, but the view of it in their page) when theyve been rejected. That way they are not being displayed old closed jobs or jobs theyve been rejected from.
+**countermeasure**: We should implement a function that removes the jobs from the view application page once the job is closed, or a functionality that allows users to delete an application (not the actual application, but the view of it in their page) when they've been rejected. That way they are not being displayed old closed jobs or jobs theyve been rejected from.
 
 ## **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 
-**Risk: ** The user adds so many filters that no jobs exist with the matching filters.
+**Risk:** The user adds so many filters that no jobs exist with the matching filters.
 
-**Probability: **High, people are picky with jobs are and likely to filter for their dream job. Its possible this job doesnt exist
+**Probability:** High, people are picky with jobs are and likely to filter for their dream job. Its possible this job doesnt exist
 
 **impact:** This is a low impact risk, as this is a common occurrence on many websites with filters.
 
@@ -169,8 +166,9 @@ countermeasure:
 ## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
 
 
-Risk and probability
-impact
-countermeasure
+Risk:
+Probability:
+impact:
+countermeasure:
 ***
 
