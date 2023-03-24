@@ -137,11 +137,11 @@ checking which tasks were completed for their deadline and which werent
 
 ### NEW TASKS ASSIGNED - DEADLINE SATURDAY MARCH 25th
 Adel: -----------------------------------------------------------------------------
-Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , and footer **COMPLETED**
-Danny: Debug system, Review PRs
-Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
-Jad: Complete task L (allow recruiter to view who applied) _**INCOMPLETE**_
-Despina: Complete Task P  (apply button functionality) **COMPLETED** , and task V (report bug feature css), as well as documentation (story points risk management, uat) **COMPLETED**
+* Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , and footer **COMPLETED**
+* Danny: Debug system, Review PRs
+* Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
+* Jad: Complete task L (allow recruiter to view who applied) _**INCOMPLETE**_
+* Despina: Complete Task P  (apply button functionality) **COMPLETED** , and task V (report bug feature css), as well as documentation (story points risk management, uat) **COMPLETED**
 
 Things to keep track of
 * Implement candidates can apply to employers job postings and be notified by the system if they are selected for interview **COMPLETED**
