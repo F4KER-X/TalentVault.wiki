@@ -70,7 +70,7 @@ Purpose of Meeting : Update team on tasks
 checking which tasks were completed for their deadline and which werent
 
 
-* Adel: Finish task S( application component) **COMPLETED**
+* Adel: Finish task S( application component) **INCOMPLETE**
 * Lauren: Finish Task H (implement the create-job form for recruiters) and E (implement pagination for the display of jobs) **COMPLETED**
 * Danny: Finish Task O (application model and routes), and J (edit functionality for job posts)**COMPLETED**
 * Ali: Finish Task A (job main page) and B(job component).**COMPLETED**
@@ -127,8 +127,8 @@ Purpose of Meeting : Update team on tasks, finalize tasks
 checking which tasks were completed for their deadline and which werent
 
 
-* Adel: complete task Q (view my application page) and R (manage applications) **COMPLETED**
-* Lauren: complete work on task T (CSS andfrontend of the filter and search bar) **COMPLETED** and begin U (javascript implementation) **PROGRESS**
+* Adel: complete task Q (view my application page) **COMPLETED** and R (manage applications) **INCOMPLETE**
+* Lauren: complete work on task T (CSS and frontend of the filter and search bar) **COMPLETED** and begin U (javascript implementation) **PROGRESS**
 * Danny: Complete task K and N **COMPLETED**
 * Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest) **PROGRESS**
 * Jad: Complete task L (allow recruiter who view who applied), and footer **INCOMPLETE**
@@ -136,9 +136,9 @@ checking which tasks were completed for their deadline and which werent
 
 
 ### NEW TASKS ASSIGNED - DEADLINE SATURDAY MARCH 25th
-Adel: finish his css and styling of his component
-* Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , footer , finish task L for jad **COMPLETED**
-* Danny: Debug system, Review PRs
+Adel: finish his css and styling of application component, implement manage application (TASK G) -- incompleted tasks finished by lauren, danny, and ali
+* Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , footer , finish task L for jad, finish css for adels task **COMPLETED**
+* Danny: Debug system, Review PRs, help complete incompleted tasks
 * Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
 * Jad: ---- incompleted tasks finished by lauren
 * Despina: Complete Task P  (apply button functionality) **COMPLETED** , and task V (report bug feature css), as well as documentation (story points risk management, uat) **COMPLETED**
