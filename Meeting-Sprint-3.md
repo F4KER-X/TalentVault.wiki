@@ -140,7 +140,7 @@ Adel: finish his css and styling of his component
 * Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , footer , finish task L for jad **COMPLETED**
 * Danny: Debug system, Review PRs
 * Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
-* Jad: ------------------------------------------ incomplete
+* Jad: ---- incompleted tasks finished by lauren
 * Despina: Complete Task P  (apply button functionality) **COMPLETED** , and task V (report bug feature css), as well as documentation (story points risk management, uat) **COMPLETED**
 
 Things to keep track of
