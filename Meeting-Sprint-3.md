@@ -136,7 +136,7 @@ checking which tasks were completed for their deadline and which werent
 
 
 ### NEW TASKS ASSIGNED - DEADLINE SATURDAY MARCH 25th
-Adel: finish his css and styling of application component, implement manage application (TASK G) -- incompleted tasks finished by lauren, danny, and ali
+* Adel: finish his css and styling of application component, implement manage application (TASK G) -- incompleted tasks finished by lauren, danny, and ali
 * Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , footer , finish task L for jad, finish css for adels task **COMPLETED**
 * Danny: Debug system, Review PRs, help complete incompleted tasks
 * Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
