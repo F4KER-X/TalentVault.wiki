@@ -136,8 +136,8 @@ checking which tasks were completed for their deadline and which werent
 
 
 ### NEW TASKS ASSIGNED - DEADLINE SATURDAY MARCH 25th
-* Adel: finish his css and styling of application component, implement manage application (TASK G) -- incompleted tasks finished by lauren, danny, and ali
-* Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , footer , finish task L for jad, finish css for adels task **COMPLETED**
+* Adel:  implement manage application (TASK G) -- **COMPLETED**
+* Lauren: Documentation: all user stories & story points, risk management, UAT , review PRs , footer , finish task L for jad, finish css for adels task(application component) **COMPLETED**
 * Danny: Debug system, Review PRs, help complete incompleted tasks
 * Ali: Begin task X (the statistics dashboard additional feature), and begin testing ( with jest)
 * Jad: ---- incompleted tasks finished by lauren
@@ -149,7 +149,7 @@ Things to keep track of
 * implement dashboard with stats **PROGRESS**
 * implement FAQ/contact us section **PROGRESS**
 * Start testing **PROGRESS**
-* Documentation for sprint 3 ***PROGRESS**
+* Documentation for sprint 3 ***COMPLETED**
 
 CHECK THE EXCEL SHEET SENT IN THE DISCORD
 
