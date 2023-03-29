@@ -151,15 +151,15 @@
 
 **countermeasure**: We should implement a function that removes the jobs from the view application page once the job is closed, or a functionality that allows users to delete an application (not the actual application, but the view of it in their page) when they've been rejected. That way they are not being displayed old closed jobs or jobs theyve been rejected from.
 
-## **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
+## **[User Story 10: Applicants can use search bar to search by job title](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 
-**Risk:** The user adds so many filters that no jobs exist with the matching filters.
+**Risk:** The user searches for a job title that doesnt exist.
 
-**Probability:** High, people are picky with jobs are and likely to filter for their dream job. Its possible this job doesnt exist
+**Probability:** High, its likely possible that  the job doesnt exist on our system, or that it exists but is called something else.
 
-**impact:** This is a low impact risk, as this is a common occurrence on many websites with filters.
+**impact:** This is a low impact risk, as this is a common occurrence on many websites with search bars.
 
-**countermeasure:** Have a message that displays when there is no matching results, and prompt users to remove some of the filters
+**countermeasure:** Have a message that displays when there is no matching results, and prompt users to search for something else
 
 
 ## **[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
