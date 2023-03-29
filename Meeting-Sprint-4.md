@@ -7,7 +7,7 @@
 Attendees include Lauren Rigante, Adel Bouchatta, Danny Mousa, Ali Noureddine
 Absences : Despina Koulisakis ,  Jah Hanna
 
-Meeting length: 40 minutes.
+Meeting length: 10 minutes.
 
 Purpose of Meeting : General Sprint 4 introduction meeting 
 
@@ -33,7 +33,7 @@ Purpose of Meeting : General Sprint 4 introduction meeting
 
 **_TO WORK ON NEXT_**
 
-### NEW TASKS ASSIGNED -DEADLINE TUESDAY APRIL 4RTH 2023
+### NEW TASKS ASSIGNED -DEADLINE TUESDAY APRIL TH 2023
 
 * Adel: Search bar
 * Lauren: Search bar
@@ -43,9 +43,63 @@ Purpose of Meeting : General Sprint 4 introduction meeting
 * Despina: Report bug
 
 
+Next Meeting : April 4th 2023, on Discord.
+
+Meeting minutes recorded by Lauren Rigante
+
+
+***
+
+
+
+# Meeting 2
+
+
+**Call to order :** A meeting was held on Discord on Tuesday April 4th 2023.
+
+Attendees include Lauren Rigante, Adel Bouchatta, Danny Mousa, Ali Noureddine, Despina Koulisakis ,  Jah Hanna
+
+Meeting length: 30 minutes.
+
+Purpose of Meeting : General Sprint 4 progress meeting 
+
+**Meeting Agenda**
+* Discuss sprint 4 tasks, allocate new tasks to people and to deadlines 
+* Review tasks that must have been completed by this deadline
+* Set up next meetings and deadlines
+
+
+## Decisions
+Previous tasks assigned last meeting -PROGRESS CHECK
+
+* Adel: Search bar 
+* Lauren: Search bar
+* Danny: 
+* Ali: 
+* Jad:  Report bug 
+* Despina: Report bug
+
+
+
+
+
+**_TO WORK ON NEXT_**
+
+### NEW TASKS ASSIGNED -DEADLINE FRIDAY APRIL 7TH 2023
+
+* Adel: 
+* Lauren: 
+* Danny: 
+* Ali: 
+* Jad:  powerpoint presentation should have progress
+* Despina: powerpoint presentation should have progress
+
+
 Next Meeting : Tuesday April 11th 2023, on Discord.
 
 Meeting minutes recorded by Lauren Rigante
+
+
 
 
 
