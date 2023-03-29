@@ -18,9 +18,8 @@ Purpose of Meeting : General Sprint 4 introduction meeting
 ## Decisions
 
 * Core feature 3-  if a posting is removed or modified by the employer, the posting must be also removed from any candidates that have already applied for it. **COMPLETED**
-* Core feature 4, managing profiles must be implemented from all user profiles (Admin, Student, and Employer)  where each profile contains information relevant to the type of profile.  For example, an employer must show fields to enter the company name, vision, industry/sector, website, size, location, and logo. The admin profile should clearly indicate the admin's user role and the permissions they have within the system. This may include access to specific features, user accounts, and data.
-* Additional Features - searchbar, report bug **TA JIMI SAID WE DO NOT NEED TO IMPLEMENT ADMIN ACCOUNT**
-* TA CLARIFIED WE DO NOT NEED 3 ADDITIONAL FEATURES, THE 2 WE HAVE ARE ENOUGH
+* Core feature 4, managing profiles must be implemented from all user profiles (Admin, Student, and Employer)  where each profile contains information relevant to the type of profile.  For example, an employer must show fields to enter the company name, vision, industry/sector, website, size, location, and logo. The admin profile should clearly indicate the admin's user role and the permissions they have within the system. This may include access to specific features, user accounts, and data.**TA JIMI SAID WE DO NOT NEED TO IMPLEMENT ADMIN ACCOUNT**
+* Additional Features - searchbar, report bug ** TA CLARIFIED WE DO NOT NEED 3 ADDITIONAL FEATURES, THE 2 WE HAVE ARE ENOUGH**
 
 * Danny -- work on testing and code smells
 * Ali -- work on testing and code smells
