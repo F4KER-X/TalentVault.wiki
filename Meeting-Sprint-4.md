@@ -33,7 +33,7 @@ Purpose of Meeting : General Sprint 4 introduction meeting
 
 **_TO WORK ON NEXT_**
 
-### NEW TASKS ASSIGNED -DEADLINE TUESDAY APRIL TH 2023
+### NEW TASKS ASSIGNED -DEADLINE TUESDAY APRIL 4TH 2023
 
 * Adel: Search bar
 * Lauren: Search bar
