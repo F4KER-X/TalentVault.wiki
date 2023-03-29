@@ -4,8 +4,8 @@
 
 **Call to order :** A meeting was held on Discord on Wednesday March 29th 2023.
 
-Attendees include Lauren Rigante, Adel Bouchatta, Danny Mousa, Ali Noureddine
-Absences : Despina Koulisakis ,  Jah Hanna
+Attendees include Lauren Rigante, Danny Mousa, Ali Noureddine
+Absences : Despina Koulisakis ,  Jah Hanna,  Adel Bouchatta
 
 Meeting length: 10 minutes.
 
