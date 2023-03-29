@@ -17,29 +17,30 @@ Purpose of Meeting : General Sprint 4 introduction meeting
 
 ## Decisions
 
-* Core feature 3-  if a posting is removed or modified by the employer, the posting must be also removed from any candidates that have already applied for it.
+* Core feature 3-  if a posting is removed or modified by the employer, the posting must be also removed from any candidates that have already applied for it. **COMPLETED**
 * Core feature 4, managing profiles must be implemented from all user profiles (Admin, Student, and Employer)  where each profile contains information relevant to the type of profile.  For example, an employer must show fields to enter the company name, vision, industry/sector, website, size, location, and logo. The admin profile should clearly indicate the admin's user role and the permissions they have within the system. This may include access to specific features, user accounts, and data.
-* Additional Features - searchbar, report bug
+* Additional Features - searchbar, report bug **TA JIMI SAID WE DO NOT NEED TO IMPLEMENT ADMIN ACCOUNT**
+* TA CLARIFIED WE DO NOT NEED 3 ADDITIONAL FEATURES, THE 2 WE HAVE ARE ENOUGH
 
-* Danny
-* Ali
-* Adel
-* Lauren
-* Despina
-* Jad
+* Danny -- work on testing and code smells
+* Ali -- work on testing and code smells
+* Adel -- work on search bar, update documentation accordingly
+* Lauren -- work on search bar, update documentation accordingly
+* Despina -- work on report bug  presentation
+* Jad -- work on report bug and presentation
 
 
 
 **_TO WORK ON NEXT_**
 
-### NEW TASKS ASSIGNED -DEADLINE MONDAY APRIL 3RD 2023
+### NEW TASKS ASSIGNED -DEADLINE TUESDAY APRIL 4RTH 2023
 
-* Adel:
-* Lauren:
+* Adel: Search bar
+* Lauren: Search bar
 * Danny: 
 * Ali: 
-* Jad: 
-* Despina: 
+* Jad:  Report bug
+* Despina: Report bug
 
 
 Next Meeting : Tuesday April 11th 2023, on Discord.
