@@ -5,7 +5,7 @@
 **Call to order :** A meeting was held on Discord on Wednesday March 29th 2023.
 
 Attendees include Lauren Rigante, Danny Mousa, Ali Noureddine
-Absences : Despina Koulisakis ,  Jah Hanna,  Adel Bouchatta
+Absences : Despina Koulisakis ,  Jad Hanna,  Adel Bouchatta
 
 Meeting length: 10 minutes.
 
@@ -55,45 +55,35 @@ Meeting minutes recorded by Lauren Rigante
 # Meeting 2
 
 
-**Call to order :** A meeting was held on Discord on Tuesday April 4th 2023.
+**Call to order :** A meeting was held on Discord on Friday April 7th 2023.
 
-Attendees include Lauren Rigante, Adel Bouchatta, Danny Mousa, Ali Noureddine, Despina Koulisakis ,  Jah Hanna
+Attendees include Lauren Rigante, Adel Bouchatta, Danny Mousa, Ali Noureddine, Despina Koulisakis ,  
 
 Meeting length: 30 minutes.
 
-Purpose of Meeting : General Sprint 4 progress meeting 
+Purpose of Meeting : Finalizing Sprint 4
 
 **Meeting Agenda**
-* Discuss sprint 4 tasks, allocate new tasks to people and to deadlines 
+* Split remaining documentation tasks
 * Review tasks that must have been completed by this deadline
-* Set up next meetings and deadlines
+
 
 
 ## Decisions
 Previous tasks assigned last meeting -PROGRESS CHECK
-
-* Adel: Search bar 
-* Lauren: Search bar
-* Danny: 
-* Ali: 
-* Jad:  Report bug 
-* Despina: Report bug
-
-
-
+* report bug and search bar have been completed -- ADDITIONAL FEATURES ARE DONE
 
 
 **_TO WORK ON NEXT_**
 
-### NEW TASKS ASSIGNED -DEADLINE FRIDAY APRIL 7TH 2023
+### NEW TASKS ASSIGNED 
 
-* Adel: 
-* Lauren: 
-* Danny: 
-* Ali: 
-* Jad:  powerpoint presentation should have progress
-* Despina: powerpoint presentation should have progress
-
+* Adel: Individual report
+* Lauren: calculate all story points for everyone, individual report, powerpoint
+* Danny: individual report, sonarqube, group report
+* Ali: individual report, group report
+* Jad:  powerpoint presentation, individual report
+* Despina: powerpoint presentation, individual report
 
 Next Meeting : Tuesday April 11th 2023, on Discord.
 
