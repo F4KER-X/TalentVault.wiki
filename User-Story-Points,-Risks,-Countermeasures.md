@@ -64,7 +64,7 @@
 **countermeasure:** Perhaps provide a forgot password feature that can help users recover their accounts by resetting their passwords.
 
 
-## **[User Story #5 Creating and Managing Student Profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
+## **[User Story #5 Creating and Managing Student Profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
 **Risk and Probability**: Due to the lack of experience and time, it will be difficult to ensure that all notifications sent will be secure and free of viruses. For instance, these notifications won't be filtered as spam and the user can potentially be exposed to data theft or other security risks. The probability of this is low but can increase if more users create accounts.
 
 
@@ -111,7 +111,7 @@
 
 
 
-## **[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
+## **[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
 **Risk and Probability**: The user may not find the posting he is looking for. This is highly probable because we do not have filtering. Thus, the higher the number of total postings, the higher the risk.
 
 **Impact**: This may lead to wasted time, and confusion, because the user will have to scroll many pages to find his posting. 
