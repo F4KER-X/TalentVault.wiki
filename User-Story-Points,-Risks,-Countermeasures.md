@@ -7,7 +7,7 @@
 **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
 * 2 STORY POINTS: The login page has a well-defined scope and relatively few acceptance criteria. As a result, the team can easily understand what needs to be done and how to test it.
 
-**[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
+**[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 * 5 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs will not take long. What will take long is the implementation of the filter feature (spoken about at the end of this document). We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
 
 **[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
