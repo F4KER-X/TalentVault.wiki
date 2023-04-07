@@ -13,7 +13,7 @@
 **[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
 * 5 STORY POINTS: this is just post/get requests from the form onto the job posting page. We are familiar with this process so it will not take long. what will take longer is the delete and edit functionality
 
-**[User Story #5 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
+**[User Story #5 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/26)**
 * 8 STORY POINTS: applying to the employers job will not take much time, but getting informed by the employer will require more time and manpower as we are not sure how to do this.
 
 
