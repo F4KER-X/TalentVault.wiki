@@ -7,18 +7,22 @@
 **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
 * 2 STORY POINTS: The login page has a well-defined scope and relatively few acceptance criteria. As a result, the team can easily understand what needs to be done and how to test it.
 
-**[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
-* 5 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs will not take long. What will take long is the implementation of the filter feature (spoken about at the end of this document). We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
-
-**[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
-* 5 STORY POINTS: this is just post/get requests from the form onto the job posting page. We are familiar with this process so it will not take long. what will take longer is the delete and edit functionality
-
-**[User Story #8 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
-* 8 STORY POINTS: applying to the employers job will not take much time, but getting informed by the employer will require more time and manpower as we are not sure how to do this.
 
 
 **[User Story #5 Creating and Managing Student Profile](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/25)**
 * 4 STORY POINTS: This wont take much time as it is just forms and database work. We are familiar with this process thanks to experience in other projects.
+
+
+**[User Story #6 Adding and managing postings to the system by the Employers](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/24)**
+* 5 STORY POINTS: this is just post/get requests from the form onto the job posting page. We are familiar with this process so it will not take long. what will take longer is the delete and edit functionality
+
+**[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
+* 5 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs will not take long. What will take long is the implementation of the filter feature (spoken about at the end of this document). We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
+
+
+**[User Story #8 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
+* 8 STORY POINTS: applying to the employers job will not take much time, but getting informed by the employer will require more time and manpower as we are not sure how to do this.
+
 
 **[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
 * 3 STORY POINTS: Implementing the apply functionality may take some time, but viewing the applications will be a quick process as it is simple to the view jobs functionality that we have already implemented
