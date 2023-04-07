@@ -111,7 +111,7 @@
 
 
 
-## **[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
+## **[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
 **Risk and Probability**: The user may not find the posting he is looking for. This is highly probable because we do not have filtering. Thus, the higher the number of total postings, the higher the risk.
 
 **Impact**: This may lead to wasted time, and confusion, because the user will have to scroll many pages to find his posting. 
@@ -128,7 +128,7 @@
 
 
 
-## **[User Story #8 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
+## **[User Story #8 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
 
 **Risk**: A user may accidentally apply twice to the same posting.
 
