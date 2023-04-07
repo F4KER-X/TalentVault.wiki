@@ -25,7 +25,7 @@
 
 
 **[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
-* 3 STORY POINTS: Implementing the apply functionality may take some time, but viewing the applications will be a quick process as it is simple to the view jobs functionality that we have already implemented
+* 4 STORY POINTS: Implementing the apply functionality may take some time, but viewing the applications will be a quick process as it is simple to the view jobs functionality that we have already implemented
 
 **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 * 6 STORY POINTS: This will take a while because we are unsure of how to implement this and none of us have previous experience doing something similar
