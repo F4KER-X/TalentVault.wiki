@@ -26,8 +26,6 @@
 **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
 * 6 STORY POINTS: This will take a while because we are unsure of how to implement this and none of us have previous experience doing something similar
 
-**[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
-* 4 STORY POINTS: This will Not take that long as we are familiar enough with JS  and database work to implement functions that calculate the statistics we are looking for (how many jobs applied to total, how many accepted, how many rejected)
 
 **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
 * 2 STORY POINTS : The CSS/HTML for this page will be simple, and we are familiar with how to implement the functionality thanks to previous projects
@@ -162,15 +160,6 @@
 **countermeasure:** Have a message that displays when there is no matching results, and prompt users to search for something else
 
 
-## **[User Story 11: Applicants can view statistics about their applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/79)**
-
-**Risk:** Applicants may be shown inaccurate statistics and/or might misinterpret the statistics they view. 
-
-**Probability:** High. Biases behind statistics as well as lack of knowledge can easily alter the applicant’s perception of their statistical results.
-
-**impact:** This can lead to misunderstandings if the applicants are given inaccurate statistics. Also, misuse of statistics might lead applicants to make wrong decisions about their careers, which gives rise to issues between the applicants and us.
-
-**countermeasure:** Ensure that applicants understand the statistics given to them by providing a detailed explanation of their results as well as the means of calculating these results.
 
 
 ## **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
