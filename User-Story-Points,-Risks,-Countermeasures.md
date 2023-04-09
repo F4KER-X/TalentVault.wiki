@@ -1,7 +1,7 @@
 # User Stories and Point Allocation
 
 **[User Story 1: Registration Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/3)**
-* 2 STORY POINTS: The registration page does not require significant design or user experience considerations, such as complex animations or custom visual elements, which can add complexity and increase the story point value.
+* 3 STORY POINTS: The registration page does not require significant design or user experience considerations, such as complex animations or custom visual elements, which can add complexity and increase the story point value. The only thing that will make it difficult is finding a way for the registration page to change based on whether the person is signing up as a recruiter or an applcant
 
 
 **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
