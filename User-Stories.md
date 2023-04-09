@@ -15,6 +15,6 @@
 - ## [User Story 9: Applicants are able to apply for a job and view their own applications](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)
 
 
-- ## [User Story 10: Applicants can Search for Jobs by Title](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)
+- ## [User Story 10: Applicants can filter through jobs by searchbar ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)
 
 - ## [User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)
