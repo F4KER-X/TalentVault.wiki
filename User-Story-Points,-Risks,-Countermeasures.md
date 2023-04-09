@@ -5,7 +5,7 @@
 
 
 **[User Story 2: Login Page](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/4)**
-* 2 STORY POINTS: The login page has a well-defined scope and relatively few acceptance criteria. As a result, the team can easily understand what needs to be done and how to test it.
+* 3 STORY POINTS: The login page has a well-defined scope and relatively few acceptance criteria. As a result, the team can easily understand what needs to be done and how to test it.
 
 
 
