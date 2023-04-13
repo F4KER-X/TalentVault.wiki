@@ -17,7 +17,7 @@
 * 6 STORY POINTS: this is just post/get requests from the form onto the job posting page. We are familiar with this process so it will not take long. what will take longer is the delete and edit functionality.
 
 **[User Story #7 Browsing for available postings](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/23)**
-* 5 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs will not take long. What will take long is the implementation of the filter feature (spoken about at the end of this document). We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
+* 6 STORY POINTS: From experience, we know the front-end design of the page and connecting to the database to get jobs will not take long. What will take long is the implementation of the filter feature (spoken about at the end of this document). We think this will take long as we have never created something like this before, and are unsure how to enable filtering by job title.
 
 
 **[User Story #8 Candidates can apply to Employers' job postings and get informed by the system in case the Employer selects them for an interview](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/27)**
@@ -25,10 +25,10 @@
 
 
 **[User Story #9 Applicants can apply to jobs and view their applications ](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/76)**
-* 5 STORY POINTS: Implementing the apply functionality may take some time, but viewing the applications will be a quick process as it is simple to the view jobs functionality that we have already implemented
+* 6 STORY POINTS: Implementing the apply functionality may take some time, but viewing the applications will be a quick process as it is simple to the view jobs functionality that we have already implemented
 
 **[User Story 10: Applicants can Filter through Jobs](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/78)**
-* 6 STORY POINTS: This will take a while because we are unsure of how to implement this and none of us have previous experience doing something similar
+* 4 STORY POINTS: This will take a while because we are unsure of how to implement this and none of us have previous experience doing something similar
 
 
 **[User Story 12: Report Bug Feature](https://github.com/F4KER-X/TalentVault-SOEN-341-Project-2023/issues/80)**
